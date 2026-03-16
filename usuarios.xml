@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="usuario.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<registro>
+    <usuarios>
+        <usuario>
+            <nombre_usuario>marquezPablo2</nombre_usuario>
+            <contrasena>pWrv85t4</contrasena>
+            <email>pablomarquez.25@campuscamara.es</email>
+            <telefono>622 598 441</telefono>
+            <codigo_postal>31940</codigo_postal>
+        </usuario>
+    </usuarios>
+</registro>
